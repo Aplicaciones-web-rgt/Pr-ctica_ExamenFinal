@@ -1,6 +1,6 @@
-using AmericanAirlines.FleetManagement.u202310000.Fleet.Interfaces.ACL;
+using Fleet.Interfaces.ACL;
 
-namespace AmericanAirlines.FleetManagement.u202310000.FlightOperations.Application.Internal.OutboundServices.ACL;
+namespace FlightOperations.Application.Internal.OutboundServices.ACL;
 
 /// <summary>
 /// Outbound ACL service allowing FlightOperations to validate aircraft availability against Fleet.
